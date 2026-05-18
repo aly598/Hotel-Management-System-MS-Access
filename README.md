@@ -14,8 +14,8 @@ A comprehensive and user-friendly desktop application built with **Microsoft Acc
 *(This is the control center of the application)*
 ### 1. Main Dashboard
 *(This is the control center of the application)*
-![Main Dashboard - View 1](images/1.png)
-![Main Dashboard - View 2](images/2.png)
+![Main Dashboard - View 1](images/1.png) ![Main Dashboard - View 2](images/2.png)
+
 
 ### 2. Guest Registration & Booking Form
 *(Handling guest profiles and managing room reservations effortlessly)*
@@ -29,7 +29,7 @@ A comprehensive and user-friendly desktop application built with **Microsoft Acc
 ![Report View 3](images/report3.png)
 ## 🗄️ Database Architecture (ERD)
 *(Entity-Relationship Diagram showing the database tables and their relations)*
-![ERD Diagram](images/erd.png)
+![ERD Diagram](images/erd.jpeg)
 
 ## 🛠️ Tech Stack
 - **Database Engine:** Microsoft Access (`.accdb`)
