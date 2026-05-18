@@ -1,0 +1,6 @@
+# MS Access lock files
+*.laccdb
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
